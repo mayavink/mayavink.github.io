@@ -1,5 +1,9 @@
-
-
+---
+layout: post
+title: "The Case Of The Missing Rooks"
+description: "3d modelling replacemnts for rooks with Onshape"
+image: images/2026/rook_plants.JPG
+---
 
 For many years now, our chess kit at home has been missing a white rook, and the other is broken. My family has not been able to obtain 2 new white rooks for a complete chess kit for years, but I changed our bloodlines reputation.( just kidding just kidding)
 
@@ -26,7 +30,7 @@ Overall, it was a very enjoyable experience, especially because I was able to cr
 
 
 ![rook_3](/images/2026/rook_3.JPG)
-![rook_plants](/images/2026/rook_plants.JPG)
+
 
 
 
