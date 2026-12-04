@@ -1,8 +1,9 @@
 ---
 title: Projects
 layout: landing
-description: 'Lorem ipsum dolor sit amet nullam consequa<br />sed veroeros. tempus adipiscing nulla.'
-image: assets/images/pic07.jpg
+description: "Things I've designed and made, from a circuit-board T-shirt to 3D-printed chess pieces."
+image: images/2026/snapvcc-thumb.jpg
+tile-link: /blog/
 nav-menu: true
 ---
 
