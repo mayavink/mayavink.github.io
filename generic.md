@@ -2,7 +2,7 @@
 layout: post
 title: Design
 description: Lorem ipsum dolor est
-image: assets/images/pic11.jpg
+image: images/2026/rook-thumb.jpg
 nav-menu: true
 ---
 
