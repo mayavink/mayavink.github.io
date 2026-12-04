@@ -1,8 +1,9 @@
 ---
 layout: post
 title: Design
-description: Lorem ipsum dolor est
+description: "3D modelling in Onshape, starting with replacement rooks for our chess set."
 image: images/2026/rook-thumb.jpg
+tile-link: /The-Case-Of-The-Missing-Rooks/
 nav-menu: true
 ---
 
